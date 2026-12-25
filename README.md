@@ -29,4 +29,4 @@ GitHub Pages from `main` root. Gyroscope requires HTTPS — Pages provides it.
 
 ---
 
-sin.ai.da · sinaida.eu
+[sinaida.eu](https://sinaida.eu/) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
